@@ -46,7 +46,7 @@ export default function MentorResultsPage() {
     : attempts;
 
   const exportCsv = () => {
-    const header = ['Nama Pengguna', 'Asal Instansi', 'Umur', 'Kota / Provinsi', 'Paket Kuis', 'Benar', 'Total Soal', 'Skor', 'Status Kesiapan', 'Waktu'];
+    const header = ['Nama Pengguna', 'Asal Instansi', 'Umur', 'Provinsi', 'Paket Kuis', 'Benar', 'Total Soal', 'Skor', 'Status Kesiapan', 'Waktu'];
     const lines = filtered.map((r) => {
       const q = Array.isArray(r.quizzes) ? r.quizzes[0] : r.quizzes;
       return [
