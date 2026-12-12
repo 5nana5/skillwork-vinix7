@@ -114,7 +114,7 @@ export async function handleAttemptRequest(req: Request, slug: string, suppliedB
     correctCount,
     totalQuestions,
     readinessVerdict,
-    lmsUrl: process.env.NEXT_PUBLIC_VINIX_LMS_URL ?? 'https://vinix7.id',
+    lmsUrl: "https://vinix7.id" ?? 'https://vinix7.id',
     review,
   });
 }
