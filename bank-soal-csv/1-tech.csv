@@ -1,0 +1,6 @@
+pertanyaan;opsi_a;opsi_b;opsi_c;opsi_d;kunci;pembahasan
+Apa hasil dari console.log(typeof null) di JavaScript?;null;object;undefined;boolean;B;Secara historis di JavaScript typeof null mengembalikan object.
+HTTP status code 401 menandakan kondisi apa?;Halaman tidak ditemukan;Server sedang sibuk;Belum terautentikasi (Unauthorized);Permintaan berhasil;C;Kode 401 berarti request membutuhkan autentikasi yang valid.
+Perintah Git mana yang mengunduh perubahan terbaru tanpa langsung merge?;git pull;git fetch;git push;git commit;B;git fetch mengambil commit terbaru dari remote tanpa menggabungkannya ke branch aktif.
+Pada REST API metode HTTP mana yang paling tepat untuk mengubah sebagian field data?;POST;DELETE;PATCH;GET;C;PATCH digunakan untuk pembaruan parsial pada resource.
+Apa fungsi utama index pada tabel database relasional?;Mengenkripsi isi kolom;Mempercepat query pencarian SELECT;Menghapus data duplikat otomatis;Mengurangi ukuran file;B;Index membuat struktur pencarian sehingga query WHERE dan JOIN berjalan jauh lebih cepat.
