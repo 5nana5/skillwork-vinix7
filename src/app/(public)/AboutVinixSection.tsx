@@ -29,7 +29,7 @@ export function AboutVinixSection() {
             </h3>
             <div className="grid gap-3 sm:grid-cols-2">
               <a
-                href="lms.vinix7.id"
+                href="https://vinix7.id"
                 target="_blank"
                 rel="noreferrer"
                 className="group flex items-center justify-between rounded-2xl border border-slate-200 bg-slate-50/70 p-3.5 transition hover:border-blue-500 dark:border-slate-800 dark:bg-slate-950/60"
@@ -40,7 +40,7 @@ export function AboutVinixSection() {
                   </span>
                   <div>
                     <div className="text-xs font-bold">{t.webProfile}</div>
-                    <div className="text-[11px] text-slate-500">vinix7.id</div>
+                    <div className="text-[11px] text-slate-500">https://vinix7.id</div>
                   </div>
                 </div>
                 <ExternalLink className="h-3.5 w-3.5 text-slate-400 group-hover:text-blue-500" />
@@ -58,7 +58,7 @@ export function AboutVinixSection() {
                   </span>
                   <div>
                     <div className="text-xs font-bold">{t.lmsPortal}</div>
-                    <div className="text-[11px] text-slate-500">lms.vinix7.id</div>
+                    <div className="text-[11px] text-slate-500">https://vinix7.id</div>
                   </div>
                 </div>
                 <ExternalLink className="h-3.5 w-3.5 text-slate-400 group-hover:text-amber-400" />
